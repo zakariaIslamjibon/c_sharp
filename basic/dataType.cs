@@ -13,10 +13,12 @@ class DataType
         surName = "Jibon";
         age = 18;
         salary = 1546.48;
+        char group = 'A';
 
         Console.WriteLine(name);
         Console.WriteLine(surName);
         Console.WriteLine(age);
         Console.WriteLine(salary);
+        Console.WriteLine(group);
     }
 }
