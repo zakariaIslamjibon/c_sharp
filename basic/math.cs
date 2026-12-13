@@ -9,18 +9,18 @@ class Math
         Console.WriteLine(30-20*2);
 
         int num1, num2;
-        int sub, div, mult, sum;
+        int sub, mult, sum;
         num1 = 30;
         num2 = 40;
 
         sum = num1 +num2;
         mult = num1*num2;
-        div = num1/num2;
+        double div = (double)num1/num2;
         sub = num1 -num2;
 
-        Console.WriteLine(sum);
+        Console.WriteLine($"find sum = {num1} + {num2} = {sum}");
         Console.WriteLine(mult);
-        Console.WriteLine(div);
+        Console.WriteLine($"{num1} / {num2} = {div.ToString("F2") } ");
         Console.WriteLine(sub);
     }
 }
