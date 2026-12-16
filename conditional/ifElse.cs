@@ -1,7 +1,7 @@
 
 using System;
 
-class ifElse
+class IfElse
 {
     public static void Main()
     {
@@ -14,15 +14,13 @@ class ifElse
         {
             Console.WriteLine($"Its ZERO : {number}");
         }
-
         else if (number > 0)
         {
             Console.WriteLine($"Its Positive : {number}");
         }
-        else (number < 0 )
+        else
         {
-            Console.WriteLine($"its Neative : {number}");
+            Console.WriteLine($"Its Negative : {number}");
         }
-
     }
 }
