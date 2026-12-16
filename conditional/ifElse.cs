@@ -19,7 +19,7 @@ class ifElse
         {
             Console.WriteLine($"Its Positive : {number}");
         }
-        else if(number < 0 )
+        else (number < 0 )
         {
             Console.WriteLine($"its Neative : {number}");
         }
