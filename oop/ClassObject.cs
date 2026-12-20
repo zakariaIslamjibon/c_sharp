@@ -9,6 +9,14 @@ namespace OOP
         public int age;
         public string mobile;
         public string email;
+
+        public  void Display()
+        {
+            Console.WriteLine($"{name}");
+            Console.WriteLine($"{age}");
+            Console.WriteLine($"{mobile}");
+            Console.WriteLine($"{email}");
+        }
     }
 
     class Test
@@ -25,6 +33,11 @@ namespace OOP
             Persone p2 = new Persone();
 
             p2.name = "Jahid";
+            p2.age = 24;
+            p2.mobile = "55466894";
+            p2.email = "jahid@gmail.com";
+
+            p2.Display();
 
             Console.WriteLine($"Name : {p1.name}");
             Console.WriteLine($"Age : {p1.age}");
