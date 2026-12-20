@@ -10,12 +10,20 @@ namespace OOP
         public string mobile;
         public string email;
 
-        public  void Display()
+        public void Same(string name, int age, string mobile, string email)
         {
-            Console.WriteLine($"{name}");
-            Console.WriteLine($"{age}");
-            Console.WriteLine($"{mobile}");
-            Console.WriteLine($"{email}");
+            this.name = name;
+            this.age = age;
+            this.mobile = mobile;
+            this.email = email;
+        }
+
+        public void Display()
+        {
+            Console.WriteLine($"Name: {name}");
+            Console.WriteLine($"Age: {age}");
+            Console.WriteLine($"Mobile: {mobile}");
+            Console.WriteLine($"Email: {email}");
         }
     }
 
@@ -25,7 +33,7 @@ namespace OOP
         {
             Persone p1 = new Persone();
 
-            p1.name = "Zakari Islam Jibon";
+            p1.name = "Zakaria Islam Jibon";
             p1.age = 21;
             p1.mobile = "01465455";
             p1.email = "zaka@gmail.com";
@@ -37,12 +45,17 @@ namespace OOP
             p2.mobile = "55466894";
             p2.email = "jahid@gmail.com";
 
-            p2.Display();
+            Persone p3 = new Persone();
 
-            Console.WriteLine($"Name : {p1.name}");
-            Console.WriteLine($"Age : {p1.age}");
-            Console.WriteLine($"Mobile : {p1.mobile}");
-            Console.WriteLine($"Email : {p1.email}");
+            p3.Same("My Name", 21, "0164666", "myem@gmail.com");
+
+            p1.Display();
+            Console.WriteLine();
+
+            p2.Display();
+            Console.WriteLine();
+
+            p3.Display();
         }
     }
 }
