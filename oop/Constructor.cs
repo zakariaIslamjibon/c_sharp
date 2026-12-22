@@ -8,7 +8,7 @@ namespace OOP
         public string name;
         public int age;
         private string mobile;
-        public string email;
+        private string email;
 
         // Parameterized Constructor
         public Constructor(string name, int age, string mobile, string email)
@@ -35,6 +35,14 @@ namespace OOP
         public string GetMobile()
         {
             return mobile;
+        }
+
+        //Properties
+
+        public string Email
+        {
+           get { return email; }
+           set { email = value; }
         }
 
         public void Display()
@@ -68,6 +76,7 @@ namespace OOP
             Console.WriteLine();
 
             p4.SetMobile("01934554646");
+            p4.Email = "myemai@gmail.com";
             p4.Display();
 
         }
