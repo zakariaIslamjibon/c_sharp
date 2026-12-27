@@ -9,6 +9,11 @@ class Array
         name[1] = "Islam";
         name[2] = "Jibon";
 
-        Console.WriteLine(name[0]);
+       
+
+        for(int i = 0 ; i<name.Length; i++)
+        {
+             Console.WriteLine(name[i]);
+        }
     }
 }
